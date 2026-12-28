@@ -4,33 +4,103 @@
   	<head>
 		<title>Robert McEachron</title>
 		<meta name="author" content="Robert McEachron"/>
-		<meta name="description" content="An undergraduate psychology student, research assistant, and writing/statistics tutor interested in psychology and computers!"/>
+		<meta name="description" content="A graduate student at the University of Wyoming studying experimental psychology, with an interest in generative artificial intelligence, virtual reality, statistics, and cognition!"/>
 		<meta charset="UTF-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1.0">
-		<meta property="og:image" content="/images/logo.ico"/>
-		<link rel="icon" type="image/x-icon" href="/images/logo.ico">
+		<meta property="og:image" content="images/logo.ico"/>
+		<link rel="icon" type="image/x-icon" href="images/logo.ico">
 	</head>
-
-
   	<style>
 		body {
             background-color: #000;
 			color: #c3c3c3;
-			font-size: 35px;
+			font-size: 150%;
 		}
-  	</style>
- 	<body>
-		<div>
-			<p>
-				Robert McEachron BIOS v3.14<br>
-				Copyright (C) 1996-98
-			</p>
-		</div>
-		<div>
-			#893-4302
-		</div>
-	</body>
-	<script>
+		/*CRT CSS graciously stolen from https://oudkee.neocities.org/tutorials/tutcrt */
+		  .crt::before {
+			content: " ";
+			display: block;
+			position: fixed;
+			top: 0;
+			left: 0;
+			bottom: 0;
+			right: 0;
+			background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%), linear-gradient(90deg, rgba(255, 0, 0, 0.06), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.06));
+			z-index: 2;
+			background-size: 100% 2px, 3px 100%;
+			pointer-events: none;
+			}
 
+			@keyframes flicker {
+			0% {
+			opacity: 0.27861;
+			}
+			5% {
+			opacity: 0.34769;
+			}
+			10% {
+			opacity: 0.23604;
+			}
+			15% {
+			opacity: 0.10626;
+			}
+			20% {
+			opacity: 0.18128;
+			}
+			25% {
+			opacity: 0.10626;
+			}
+			30% {
+			opacity: 0.18128;
+			}
+			35% {
+			opacity: 0.23604;
+			}
+			}
+
+			.crt::after {
+			content: " ";
+			display: block;
+			position: fixed;
+			top: 0;
+			left: 0;
+			bottom: 0;
+			right: 0;
+			background: rgba(18, 16, 16, 0.1);
+			opacity: 0;
+			z-index: 2;
+			pointer-events: none;
+			animation: flicker 0.15s infinite;
+			}
+  	</style>
+ 	<body onload="typeWriter()">
+		<div class="crt"></div>
+			<p> Robert McEachron BIOS v3.14<br>
+				Copyright (C) 1996-98 <br><br>
+				BIOS Version v1.03
+			</p>
+		 <p id="demo" style="white-space: pre-line;"></p>
+
+	</body>
+	<script> 
+		// Script adapted from GeeksforGeeks tutorial
+		var i = 0;
+		var txt = 'Processing browser settings... \n Determining best content fit... \n Loading server... \n Explorer loaded \n Desktop Env loaded \n Robert98 OS Check...... \n\n\n Successfuly loaded all modules \n Booting......';
+		var speed = 13;
+
+		function typeWriter() {
+			if (i < txt.length) {
+				document.getElementById("demo").textContent += txt.charAt(i);
+				i++;
+				setTimeout(typeWriter, speed);
+			}
+			else {
+				setTimeout(() => {
+						let newloc = "desktop.html";
+            	window.location.replace(newloc);
+				}, 2000);
+
+			}
+		}	
 	</script>
 </html>

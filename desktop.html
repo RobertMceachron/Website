@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title>Robert McEachron</title>
+	<meta name="author" content="Robert McEachron"/>
+	<meta name="description" content="A graduate student at the University of Wyoming studying experimental psychology, with an interest in generative artificial intelligence, virtual reality, statistics, and cognition!"/>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta property="og:image" content="images/logo.ico"/>
+	<link rel="icon" type="image/x-icon" href="images/logo.ico">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body onload="timeGrabber()">
+
+<!-- About Tab !-->
+<div id="aboutTab">
+    <div class="tabContainer" id="tabContainer">
+        <div class="tabHeader" id="tabHeader">
+            <img src="images/icons/book.png" class="tabHeaderImage">
+            About Me
+            <div class="applicationClose" onclick="showAbout()">✕</div>
+        </div>
+        <div class="tabBackground">
+            <div class="aboutTab">
+                <img src="images/robert.jpg" class="imageBorder">                  
+                <p style="padding: 5px; text-align:left;">
+                    Hello!
+                    <br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I am currently a graduate student in experimental psychology at the University of Wyoming. At the moment, my areas of interest include generative artifical intelligence, statistics, virtual reality (VR), and cognition.
+                    <br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I have experience coding in R, Python, C#, and HTML. Additionally, I have experience creating Arduinos and 3D modeling in Blender among other various technology related skills. I'm working on an open-source project (OAVRR) that will help researchers in psychology have easier access to VR simulations and toolkits. If you have any questions or would like to reach out, contact me@robertmceachron.com
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Curriculum Vitae Tab !-->
+<div id="cvTab" style="display: none;">
+    <div class="tabContainer" id="tabContainer1">
+        <div class="tabHeader" id="tabHeader">
+            <img src="images/icons/paper.png" class="tabHeaderImage">
+            Curriculum Vitae
+            <div class="applicationClose" onclick="showCV()">✕</div>
+        </div>
+        <div class="tabBackground" id="cvTabSize" style="width: 100%; height: 80vh;">
+            <object class="pdf" data="attachments/CV.pdf" style="width: 99%; height: 79vh;" id="PDFReader"></object>
+        </div>
+    </div>
+</div>
+
+<!-- Code Repo Tab !-->
+<div id="codeRepoTab" style="display: none;">
+    <div class="tabContainer">
+        <div class="tabHeader">
+            <img src="images/icons/coderepo.png" class="tabHeaderImage">
+            Code Repository
+            <div class="applicationClose" onclick="showCodeRepo()">✕</div>
+        </div>
+            <div class="tabBackground" style="width: 100%; height: 80vh;">
+                    <div style="display: flex; justify-content: left; align-items: center; padding: 3px;">
+                        <div class="codeRepositoryNavigation">
+                            <!-- Overview Section -->
+                            <div class="codeRepositoryTitles">Overview</div>
+                            <div class="codeRepositoryCodeBase" style="justify-content: center;" onclick="codeRepoAbout()">About Code</div>
+                            <!-- Virtual Reality Section -->
+                            <div class="codeRepositoryTitles">Virtual Reality</div>
+                            <div class="codeRepositoryCodeBase" onclick="codeRepoOAVRR()">
+                                <img src="images/icons/bluepc.png" style="height: 32px;">
+                                Open Access Virtual Reality Research
+                            </div>
+                            <div class="codeRepositoryCodeBase" onclick="codeRepoAngst()">
+                                <img src="images/icons/angstvr.png" style="height: 32px;">
+                                Angst VR
+                            </div>
+                            <div class="codeRepositoryCodeBase" onclick="codeRepoInfluxion()">
+                                <img src="images/icons/influxion.png" style="height: 32px;">
+                                Influxion VR
+                            </div>
+                            <!-- Miscellaneous Section -->
+                            <div class="codeRepositoryTitles">Miscellaneous</div>
+                            <div class="codeRepositoryCodeBase" onclick="codeRepoHz()">
+                                <img src="images/icons/arduino.png" style="height: 32px;">
+                                Arduino Hz Checker
+                            </div>
+                            <!-- Data Analysis Section -->
+                            <div class="codeRepositoryTitles">Data Analysis</div>
+                            <div class="codeRepositoryCodeBase" onclick="codeRepoWorldview()"> Worldview & Math Anxiety</div>
+                            <div class="codeRepositoryCodeBase" onclick="codeRepoNaturalDisaster()">Natural Disaster VR </div>
+                        </div>
+                        <!-- Text Section -->
+                        <div class="codeRepositoryViewer">
+                            <div id="codeRepoText">
+                            </div>
+                        </div>
+                    </div>
+                 </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- YouTube Popup !-->
+<div id="popupYoutube" style="display: none;">
+    <div class="tabContainer" style=" max-width: 500px;">
+        <div class="tabHeader">
+            <img src="images/icons/youtube.png" class="tabHeaderImage">
+            External Link
+        </div>
+        <div class="tabBackground" style="height: 100px; justify-content: center; text-align: center; align-items: center; align-content: center;">
+            Are you sure you would like to leave the website?
+            <div style="display: flex; justify-content: center; align-items: center; padding: 3px">
+                <a href="https://www.youtube.com/@robertmceachron">
+                    <div class="button" style="width: 100px; margin-right: 10px;">Yes</div>
+                </a>
+                <div class="button" style="width: 100px;" onclick="showPopupYoutube()">No</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+<!-- Start Menu !-->
+<div class="applicationLauncher" id="applicationLauncher" style="display: none;">
+    <div class="applicationLauncherLeftImage">
+        <div class="startLeftTitle">Robert 98</div>
+    </div>
+        <!-- About Start Button -->
+            <div class="application" onclick="showAbout()">
+                <div class="applicationIcon"><img src="images/icons/book.png" class="applicationIconImage"></div>
+                <div class="applicationText">About</div>
+            </div>
+            <div class="startIconSpacer"></div>
+        <!-- CV Start Button -->
+            <div class="application" onclick="showCV()">
+                <div class="applicationIcon"><img src="images/icons/paper.png" class="applicationIconImage"></div>
+                <div class="applicationText">CV</div>
+            </div>
+            <div class="startIconSpacer"></div>
+        <!-- Code Repository Start Button -->
+            <div class="application" onclick="showCodeRepo()">
+                <div class="applicationIcon"><img src="images/icons/coderepo.png" class="applicationIconImage"></div>
+                <div class="applicationText">Code Repo</div>
+            </div>
+            <div class="startIconSpacer"></div>
+        <!-- YouTube Start Button -->
+            <div class="application" onclick="showPopupYoutube()">
+                <div class="applicationIcon"><img src="images/icons/youtube.png" class="applicationIconImage"></div>
+                <div class="applicationText">YouTube</div>
+            </div>
+            <div class="startIconSpacer"></div>
+</div>
+
+<!-- Taskbar !-->
+<div class="taskbar">
+    <img src="images/icons/start.jpg" class="startButton" onclick="showApplicationLauncher()">
+    <div style="display: flex; justify-content: space-between; align-items: center; padding-bottom: 1px">
+            <div style="width: 125px; height: 40px"></div>
+                <div id="taskbarAppAbout" class="taskbarApp">
+                    <div style="display: flex;" onclick="minMaxAbout()">
+                        <div class="applicationIcon"><img src="images/icons/book.png" class="applicationIconImage"></div>
+                        <div class="applicationText">About</div>
+                    </div>
+                </div>
+                <div id="taskbarAppCV" class="taskbarApp" style="display: none;">
+                    <div style="display: flex;" onclick="minxMaxCV()">
+                        <div class="applicationIcon"><img src="images/icons/paper.png" class="applicationIconImage"></div>
+                        <div class="applicationText">CV</div>
+                    </div>
+                </div>
+                <div id="taskbarAppCodeRepo" class="taskbarApp" style="display: none;">
+                    <div style="display: flex;" onclick="minxMaxCodeRepo()">
+                        <div class="applicationIcon"><img src="images/icons/coderepo.png" class="applicationIconImage"></div>
+                        <div class="applicationText">Code Repo</div>
+                    </div>
+                </div>
+    </div>
+    <div id="clock" class="clock">
+        0:00
+    </div>
+</div>
+
+</body>
+</html>
+
+<script src="javascript/main.js"></script>
+<script src="javascript/import.js"></script>
