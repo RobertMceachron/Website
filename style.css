@@ -3,6 +3,13 @@ body{
   background-color: #008080;
   overflow: hidden;
 }
+table, th, td {
+  text-align: center; 
+  border: 1px solid black;
+} 
+
+
+
 .taskbar{
   border:0 outset grey;
   border-top:5px solid lightgrey;
@@ -144,7 +151,7 @@ body{
 .imageBorder{
   border: 10px solid rgb(192, 192, 192);
   outline: outset 2px rgb(219, 219, 219);
-  width: 350px;
+  max-width: 300px;
 }
 .button{
   border: 5px outset white;
@@ -271,13 +278,16 @@ body{
   width: 95%;
 }
 .imageBorder{
-width: 90%;
+  width: 90%;
 }
 .aboutTab{
   display: flex;
   flex-wrap: wrap;
   padding: 3px;
-  max-height: 60vh;
+  max-height: 80vh;
   overflow: scroll;
+}
+.codeRepositoryNavigation{
+  width: 100px; 
 }
 }

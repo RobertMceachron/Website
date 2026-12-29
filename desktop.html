@@ -8,6 +8,7 @@
 	<meta property="og:image" content="images/logo.ico"/>
 	<link rel="icon" type="image/x-icon" href="images/logo.ico">
     <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
 </head>
 
 
@@ -15,7 +16,7 @@
 
 <!-- About Tab !-->
 <div id="aboutTab">
-    <div class="tabContainer" id="tabContainer">
+    <div class="tabContainer" id="tabContainer" style="max-width: 700px;">
         <div class="tabHeader" id="tabHeader">
             <img src="images/icons/book.png" class="tabHeaderImage">
             About Me
@@ -59,11 +60,11 @@
             <div class="applicationClose" onclick="showCodeRepo()">✕</div>
         </div>
             <div class="tabBackground" style="width: 100%; height: 80vh;">
-                    <div style="display: flex; justify-content: left; align-items: center; padding: 3px;">
+                <div style="display: flex; justify-content: left; align-items: center; padding: 3px;">
                         <div class="codeRepositoryNavigation">
                             <!-- Overview Section -->
                             <div class="codeRepositoryTitles">Overview</div>
-                            <div class="codeRepositoryCodeBase" style="justify-content: center;" onclick="codeRepoAbout()">About Code</div>
+                            <div class="codeRepositoryCodeBase" onclick="codeRepoAbout()">About Code Repo</div>
                             <!-- Virtual Reality Section -->
                             <div class="codeRepositoryTitles">Virtual Reality</div>
                             <div class="codeRepositoryCodeBase" onclick="codeRepoOAVRR()">
@@ -94,12 +95,11 @@
                             <div id="codeRepoText">
                             </div>
                         </div>
-                    </div>
                  </div>
             </div>
-        </div>
     </div>
 </div>
+
 
 <!-- YouTube Popup !-->
 <div id="popupYoutube" style="display: none;">
@@ -178,7 +178,6 @@
                 </div>
     </div>
     <div id="clock" class="clock">
-        0:00
     </div>
 </div>
 

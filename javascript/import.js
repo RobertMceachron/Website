@@ -1,17 +1,28 @@
 
 // About Text
 const codeRepoAboutText = `
-    <h1>Overview</h1>
+    <h1>Welcome to my Code Repository</h1>
+
+    The Code Repository page is an alternative viewing experience to my <a href="https://github.com/RobertMceachron">Github</a> page, with the hopes of eventually moving all code here. Regarding my code, it is completely open source and free to use in any capacity; just please cite your sources. No generative artificial intelligence has been used to code any of my projects, and all dependencies are cited in comments. If there is an issue with any of the software, please email me@robertmceachron.com
 `
 
 function codeRepoAbout() {
     document.getElementById('codeRepoText').innerHTML = codeRepoAboutText;   
 }
 
+// Default View
+document.getElementById('codeRepoText').innerHTML = codeRepoAboutText;
+
 
 //Angst VR Text
 const codeRepoAngstText = `
-    Angst VR
+    <p align="center">
+        <img src="images/icons/angstvr.png" alt="Angst logo" style="max-width: 200px;">
+    </p>
+
+    <center> <h1> Angst VR </h1> </center>
+    <b>Angst VR</b> AngstVR is an application that allows users to easily desensitize themselves to their biggest fears and phobias in an immersive virtual reality environment. Angst offers a set of features to change the environment and stimuli, while enabling licensed mental health professionals to virtually connect and monitor their client. The program is currently still in development. 
+    <br><br>
 `
 function codeRepoAngst() {
     document.getElementById('codeRepoText').innerHTML = codeRepoAngstText;   
@@ -20,7 +31,67 @@ function codeRepoAngst() {
 
 //Open Access VR Text
 const codeRepoOVARRText = `
-    OAVRR
+<center> <h1> Open Access Virtual Reality Research </h1> </center>
+<b>Open Access Virtual Reality Research (OAVRR)</b> is a project dedicated to enhancing access to materials and toolkits surrounding psychological testing in immersive virtual environments. Intended for use in the Unity Engine, all the code is publicly available and coded in C#.  If you require any assistance or want to give suggestions, please feel free to reach out to me@robertmceachron.com
+
+<h2> Toolkits </h2>
+<h3> Gamma Entrainment </h3>
+The gamma entrainment toolkit includes a gamma entrainment script with four options: Object, Object Outline (Outer Edge), Object Outline (All Edges), and Full-Screen. All the entrainment scripts can be added to any object in Unity. Furthermore, the line thickness and Hertz (Hz) can be customized to allow for any array of entrainments. 
+<h3> Navigational & Movement Tracking </h3>
+The navigational and movement tracking toolkit includes a suite of tools used to track various movement-related variables, including (x,y,z) coordinates and headset rotation. All the variables automatically export to your desired format (CSV, or xlsx). 
+<h3> Eye-Tracking </h3>
+The eye-tracking module contains scripts involving gaze (eye position and orientation) relative to the headset, gaze relative to the virtual environment, pupil diameter and position, and eye openness. All the aforementioned variables can be automatically saved and exported to a CSV or xlsx file. Furthermore, gaze relative to the virtual environment can be tracked relative to certain objects and allows for a “heatmap” playback where the most looked at objects have warmer colors. 
+<h2> Additional Information </h2>
+<h3> File Structure </h3>
+<ul>
+    <li> <b>Assets</b> - Includes any necessary files to use the pre-made simulations. These can also be used freely in any of your simulations. </li>
+    <li> <b>Showcases</b> - Includes scene files that showcase each of the toolkits. Use this is to try out each module and can be a great debugging tool to see if your hardware is compatible. </li>
+    <li> <b>Toolkits</b> - Contains all individual toolkits, which contain all files required to add them to your project. If you are using OAVRR to add a module/feature to your project, these are the files you will want to use. </li>
+    <li> <b>Simulations</b> - Includes fully coded simulations ready for use in psychological research. </li>
+</ul>
+
+ OAVRR<br>
+   ├── Assets<br>
+   ├── Showcases<br>
+   ├── Toolkits<br>
+   │   ├── Gamma Entrainment<br>
+   │   ├── Nav/Movement Tracking<br>
+   │   └── Eye Tracking<br>
+   └── Simulations<br>
+       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── Simple Gamma Entrainment<br>
+
+<h3> Compatibility </h3>
+OAVRR was designed with Unity version 6000.6.2f1 in mind, although much of the code is likely compatible with newer versions of the editor. Furthermore, the VIVE OpenXR Plugin v2.5.1 was used to connect with the VIVE Focus 3 Eye Tracker. 
+<br><br> 
+
+<table>
+    <tr> 
+        <td><b>Headset</b></td>
+        <td><b>Gamma</b></td>
+        <td><b>Nav/Movement</b></td>
+        <td><b>Eye Tracking</b></td>
+    </tr>
+    <tr>
+        <td>Meta Quest 3</td>
+        <td>❔</td>
+        <td>❔</td>
+        <td>❌</td>
+    </tr>
+    <tr>
+        <td>Meta Quest 2</td>
+        <td>❔</td>
+        <td>❔</td>
+        <td>❌</td>
+    </tr>
+    <tr>
+        <td>VIVE Focus 3</td>
+        <td>✅</td>
+        <td>✅</td>
+        <td>✅*</td>
+    </tr>
+</table>
+
+<b>Note</b>: Anything with an asterisk (\*) has specifications <br>
 `
 
 function codeRepoOAVRR() {
