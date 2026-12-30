@@ -106,8 +106,8 @@ table, th, td {
 }
 .clock{
   position: absolute;
-  right: 5px;
-  height: 40px;
+  right: 0px;
+  height: 42px;
   border: 3px inset white;
   display: flex;
   justify-content: center;
@@ -115,6 +115,7 @@ table, th, td {
   padding-left: 6px;
   padding-right: 6px;
   background-color: #c3c3c3;
+  box-shadow: -5px 1px 5px 1px #c3c3c3;
 }
 
 
@@ -201,8 +202,10 @@ table, th, td {
 }
 .aboutTab{
   display: flex;
+  justify-content: center;
   gap: 16px; 
   overflow: hidden;
+  padding: 15px;
 }
 
 
@@ -211,7 +214,7 @@ table, th, td {
 /* Code Repository */
 .codeRepositoryNavigation{
   width: 250px; 
-  height: 75vh;
+  height: 78vh;
   background-color: white;
   box-shadow: 1px 1px 5px black inset;
   border: 3px solid rgb(219, 219, 219);
@@ -240,8 +243,6 @@ table, th, td {
   font-weight: bold;
   color: white;
   padding-top: 1px;
-  padding-top: 1px;
-
   margin-bottom: 5px;
   font-size: medium;
 }
@@ -261,7 +262,7 @@ table, th, td {
   cursor: pointer;
 }
 .codeRepositoryViewer{
-  height: 75vh;
+  height: 78vh;
   width: 90%;
   padding-left: 10px;
   background-color: white;

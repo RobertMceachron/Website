@@ -25,17 +25,22 @@ function showApplicationLauncher() {
 function showAbout() {
     var x = document.getElementById("aboutTab");
     var y = document.getElementById("taskbarAppAbout");
+    var z = document.getElementById("applicationLauncher")
     if (x.style.display === "none") {
         x.style.display = "block";
         y.style.display = "block";
+        z.style.display = "none";
+
     } else {
         x.style.display = "none";
         y.style.display = "none";
+        z.style.display = "none";
     }
 }
 function minMaxAbout() {
     var x = document.getElementById("aboutTab");
     var y = document.getElementById("taskbarAppAbout");
+    var z = document.getElementById("applicationLauncher")
     if (x.style.display === "none") {
         x.style.display = "block";
         y.style.backgroundColor = "#c3c3c3";
@@ -50,12 +55,15 @@ function minMaxAbout() {
 function showCV() {
     var x = document.getElementById("cvTab");
     var y = document.getElementById("taskbarAppCV");
+    var z = document.getElementById("applicationLauncher")
     if (x.style.display === "none") {
         x.style.display = "block";
         y.style.display = "block";
+        z.style.display = "none";
     } else {
         x.style.display = "none";
         y.style.display = "none";
+        z.style.display = "none";
     }
 }
 function minxMaxCV() {
@@ -77,12 +85,15 @@ function minxMaxCV() {
 function showCodeRepo() {
     var x = document.getElementById("codeRepoTab");
     var y = document.getElementById("taskbarAppCodeRepo");
+    var z = document.getElementById("applicationLauncher")
     if (x.style.display === "none") {
         x.style.display = "block";
         y.style.display = "block";
+        z.style.display = "none";
     } else {
         x.style.display = "none";
         y.style.display = "none";
+        z.style.display = "none";
     }
 }
 function minxMaxCodeRepo() {
@@ -102,10 +113,13 @@ function minxMaxCodeRepo() {
 // YouTube
 function showPopupYoutube() {
     var x = document.getElementById("popupYoutube");
+    var z = document.getElementById("applicationLauncher")
     if (x.style.display === "none") {
         x.style.display = "block";
+        z.style.display = "none";
     } else {
         x.style.display = "none";
+        z.style.display = "none";
     }
 }
 
