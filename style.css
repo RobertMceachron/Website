@@ -207,10 +207,8 @@ table, th, td {
   display: flex;
   justify-content: center;
   align-content: center;
-  gap: 16px; 
   overflow: hidden;
   padding: 15px;
-  max-height: 78vh;
 }
 
 
