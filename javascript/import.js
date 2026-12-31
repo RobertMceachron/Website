@@ -31,9 +31,9 @@ function codeRepoAngst() {
 
 //Open Access VR Text
 const codeRepoOVARRText = `
-    <p align="center">
+    <!--<p align="center">
         <img src="images/icons/bluepc.png" alt="Influxion logo" style="width: 200px;">
-    </p>
+    </p> --!>
     <center> <h1> Open Access Virtual Reality Research </h1> </center>
     <b>Open Access Virtual Reality Research (OAVRR)</b> is a project dedicated to enhancing access to materials and toolkits surrounding psychological testing in immersive virtual environments. Intended for use in the Unity Engine, all the code is publicly available and coded in C#.  If you require any assistance or want to give suggestions, please feel free to reach out to me@robertmceachron.com
 
@@ -105,7 +105,7 @@ function codeRepoOAVRR() {
 // Influxion Menu
 const codeRepoInfluxionText = `
     <p align="center">
-        <img src="images/icons/influxion.png" alt="Influxion logo">
+        <img src="images/icons/influxion.png" alt="Influxion logo" style="width: 200px;">
     </p>
 
     <center> <h1> Influxion VR </h1> </center>
@@ -137,28 +137,24 @@ function codeRepoInfluxion() {
 
 // Arduino Hz Checker
 const codeRepoHzText = `
-    Arduino
+    <br><br>Currently in development. Please check back when published!<br><br>
 `
 
 function codeRepoHz() {
     document.getElementById('codeRepoText').innerHTML = codeRepoHzText;   
 }
 
+// Website
+const codeWebsiteText = `
+    <p align="center">
+        <img src="images/logo.png" alt="Website Logo" style="width: 200px;">
+    </p>
 
-// Worldview
-const codeRepoWorldviewText = `
-    Worldview
+    <center> <h1> Personal CV Website </h1> </center>
+    My personal CV is what you are currently using to read this! I'm a big fan of older computer software, and thus my website is themed after Windows 98. Everything has been coded in HTML, CSS, and JavaScript, with no external scripts, fonts, or resources. Some icons are property of Microsoft from Windows 98.
+    <br><br>
 `
 
-function codeRepoWorldview() {
-    document.getElementById('codeRepoText').innerHTML = codeRepoWorldviewText;   
-}
-
-// Natural Disaster
-const codeRepoNaturalDisasterText = `
-    Natural Disaster
-`
-
-function codeRepoNaturalDisaster() {
-    document.getElementById('codeRepoText').innerHTML = codeRepoNaturalDisasterText;   
+function codeWebsite() {
+    document.getElementById('codeRepoText').innerHTML = codeWebsiteText;   
 }
